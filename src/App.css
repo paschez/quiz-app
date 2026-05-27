@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+body{
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    align-items: center;
+}
+div{
+    
+    width: 100%;
+    min-height: 200px;
+    
+}
+.container{
+display: block;
+width: 500px;
+background: #f0f0f0;
+ box-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+ margin: 20px auto;
+ padding: 20px;
+}
+h1{
+    text-align: center;
+    /* background: yellow; */
+    font-size: 30px;
+}
+h2{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 20px;
+}
+.question{
+    margin-top: 20px;
+}
+.option-btn{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    /* background: #007BFF; */
+    background: rgba(30%, 30%, 65%, 50%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: left;
+}
+.option-btn.selected{
+    background: rgba(1%, 1%, 100%, 80%);
+}
+.option-btn.selected:hover{
+    background: rgba(1%, 1%, 100%, 85%);
+}
+
+.option-btn:hover {
+    background: rgba(40%, 40%, 65%, 80%);
+}
+.option-btn:active {
+    background: rgba(30%, 30%, 65%, 90%);
+    /* background: rgba(1%, 1%, 100%, 70%); */
+}
+.selected-para{
+    margin-top: 15px;
+}
+.nav-btn{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    min-height: 50px;
+}
+.nav-btn button{
+width: 60px;
+height: 30px;
+background: rgba(1%, 1%, 100%, 70%);
+color: #fff;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+.nav-btn button:hover{
+    background: rgba(1%, 1%, 100%, 60%);
+}
+.nav-btn button:active{
+    background: rgba(1%, 1%, 100%, 50%);
+    /* background: rgba(1%, 1%, 100%, 70%); */
+}
+.restart-btn{
+    margin: 3rem 40%;
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    transition: background color 0.3s;
+    background: rgba(1%, 1%, 100%, 70%);
+    color: #fff;
+}
+.restart-btn:hover{
+    border: 1px solid blue;
+}
+.restart-btn:active{
+   background: rgba(1%, 1%, 100%, 50%);
+   color: #fff;
+}
+@media screen and (max-width: 500px) {
+    .container{
+        width: 90%;
+    }
+}
